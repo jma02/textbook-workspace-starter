@@ -2,6 +2,12 @@
 
 Build an exercise website from any textbook PDF. The workspace links problems to passages in the book and keeps a searchable exercise list, LaTeX drafts, progress, and chapter notes alongside the viewer. Drafts autosave in the browser and can be exported. An optional GitHub App can sync drafts to a private repository.
 
+## Use the Codex skill
+
+The [Build a Textbook Workspace skill](.agents/skills/build-textbook-workspace/SKILL.md) is included in this repository. Open the checkout in Codex, attach a textbook PDF, and ask:
+
+> Use `$build-textbook-workspace` to create an exercise website from this PDF.
+
 ## Run locally
 
 Use Node.js 20.19 or newer and run `npm start`. Open the local URL printed in the terminal. The starter includes a short original sample. Use `npm test` to run checks and `npm run build` to create a deployable worker.

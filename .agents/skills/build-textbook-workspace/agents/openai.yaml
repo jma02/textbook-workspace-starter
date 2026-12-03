@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build a Textbook Workspace"
+  short_description: "Create an exercise website from any textbook PDF"
+  default_prompt: "Use $build-textbook-workspace to create an exercise website from my attached textbook PDF."
