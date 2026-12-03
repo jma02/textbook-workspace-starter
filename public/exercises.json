@@ -1,0 +1,95 @@
+{
+  "title": "Workshop timing",
+  "book": {
+    "title": "Workshop timing: An interval exercise sampler",
+    "pageCount": 3
+  },
+  "chapters": [
+    { "id": 1, "title": "Combining time windows", "page": 1, "pdfPage": 1 },
+    { "id": 2, "title": "Linked durations", "page": 3, "pdfPage": 3 }
+  ],
+  "exercises": [
+    {
+      "id": "1.1",
+      "chapter": 1,
+      "title": "Exercise 1.1",
+      "label": "Attaining every combined delay",
+      "latex": "Two independent workshop delays range over $[2,5]$ and $[4,8]$ minutes. Show that every total delay in $[6,13]$ is possible, including the two endpoints. Give a rule for choosing the individual delays for a prescribed total.",
+      "page": 2,
+      "pdfPage": 2,
+      "figures": [],
+      "references": [
+        {
+          "kind": "section",
+          "id": "1.1",
+          "title": "Adding delay bounds",
+          "heading": "1.1 Adding delay bounds",
+          "anchor": "1.1 Adding delay bounds",
+          "page": 1,
+          "pdfPage": 1
+        }
+      ],
+      "laterCitations": [
+        {
+          "kind": "section",
+          "id": "2.1",
+          "title": "When durations are linked",
+          "heading": "2.1 When durations are linked",
+          "anchor": "2.1 When durations are linked",
+          "page": 3,
+          "pdfPage": 3
+        }
+      ]
+    },
+    {
+      "id": "1.2",
+      "chapter": 1,
+      "title": "Exercise 1.2",
+      "label": "Rescaling a signed time adjustment",
+      "latex": "A clock adjustment $x$ lies in $[-2,5]$ seconds. Find the exact interval for $-3x$. Explain how multiplying an interval by any negative number changes the roles of its endpoints.",
+      "page": 2,
+      "pdfPage": 2,
+      "figures": [],
+      "references": [
+        {
+          "kind": "section",
+          "id": "1.2",
+          "title": "Rescaling delay bounds",
+          "heading": "1.2 Rescaling delay bounds",
+          "anchor": "1.2 Rescaling delay bounds",
+          "page": 1,
+          "pdfPage": 1
+        }
+      ]
+    },
+    {
+      "id": "2.1",
+      "chapter": 2,
+      "title": "Exercise 2.1",
+      "label": "Bounding a total with linked durations",
+      "latex": "Preparation takes $x$ minutes, with $3 \\le x \\le 6$. A timer makes cleanup take $14-2x$ minutes. Find the sharp interval for the combined duration. Compare it with the bound obtained by treating the two duration intervals as independent.",
+      "page": 3,
+      "pdfPage": 3,
+      "figures": [],
+      "references": [
+        {
+          "kind": "passage",
+          "id": "linked-timer",
+          "title": "Substituting the timing constraint",
+          "anchor": "Substitute the timing constraint before bounding the total.",
+          "page": 3,
+          "pdfPage": 3
+        },
+        {
+          "kind": "section",
+          "id": "1.1",
+          "title": "Adding delay bounds",
+          "heading": "1.1 Adding delay bounds",
+          "anchor": "1.1 Adding delay bounds",
+          "page": 1,
+          "pdfPage": 1
+        }
+      ]
+    }
+  ]
+}

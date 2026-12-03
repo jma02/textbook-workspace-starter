@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.openai/
+.env
+.env.*
+/content/
+/public/textbook.pdf

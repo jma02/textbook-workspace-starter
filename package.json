@@ -1,0 +1,15 @@
+{
+  "name": "textbook-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "start": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate-data.mjs",
+    "test": "node --test"
+  }
+}
